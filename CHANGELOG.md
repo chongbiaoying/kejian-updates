@@ -22,3 +22,14 @@
 ### 基础说明
 
 - 兼容 Android 8.0 及以上系统，原生无广告，公开版不含个人课表。
+
+## 历史版本归档
+
+以下为补录的历史版本记录，日常升级请直接使用 [最新稳定版](https://github.com/chongbiaoying/kejian-updates/releases/latest)。
+
+- [v1.5.1](https://github.com/chongbiaoying/kejian-updates/releases/tag/v1.5.1)
+- [v1.5.0](https://github.com/chongbiaoying/kejian-updates/releases/tag/v1.5.0)
+- [v1.4.0](https://github.com/chongbiaoying/kejian-updates/releases/tag/v1.4.0)
+- [v1.3.0](https://github.com/chongbiaoying/kejian-updates/releases/tag/v1.3.0)
+- [v1.2.2](https://github.com/chongbiaoying/kejian-updates/releases/tag/v1.2.2)
+- [v1.2.1](https://github.com/chongbiaoying/kejian-updates/releases/tag/v1.2.1)

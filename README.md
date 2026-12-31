@@ -42,4 +42,4 @@
 
 本仓库仅发布签名 APK 与配套文档，不包含应用源代码。
 
-仓库根目录中保留的编号 APK 与 `version.json` 仅用于兼容旧版应用内更新，新安装或常规升级请优先使用 [最新 Release](https://github.com/chongbiaoying/kejian-updates/releases/latest) 中的 `KeJian-Android.apk`。
+仓库默认分支保持为 `main`，根目录仅保留最新 `KeJian-10.apk` 与 `version.json` 以配合手机应用内更新。常规下载请使用 [最新 Release](https://github.com/chongbiaoying/kejian-updates/releases/latest) 中的 `KeJian-Android.apk`，历史版本可在 [Releases](https://github.com/chongbiaoying/kejian-updates/releases) 中查阅。
