@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="课间 KeJian — 一周课程，一眼看清">
+  <title>课间 KeJian — 一周课程，一眼看清</title>
+  <defs>
+    <!-- Banner rounded clip -->
+    <clipPath id="banner-clip">
+      <rect x="0" y="0" width="1200" height="400" rx="28" ry="28"/>
+    </clipPath>
+
+    <!-- Timetable card rounded clip -->
+    <clipPath id="card-clip">
+      <rect x="496" y="24" width="672" height="352" rx="20" ry="20"/>
+    </clipPath>
+
+    <!-- Deep teal editorial background gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B2E30"/>
+      <stop offset="52%" stop-color="#104142"/>
+      <stop offset="100%" stop-color="#155350"/>
+    </linearGradient>
+
+    <!-- Subtle atmospheric glows -->
+    <radialGradient id="glow-mint" cx="15%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-orange" cx="38%" cy="94%" r="44%">
+      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- App icon squircle gradient -->
+    <linearGradient id="icon-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#196461"/>
+      <stop offset="100%" stop-color="#0C3537"/>
+    </linearGradient>
+
+    <!-- Accent bar gradient -->
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+
+    <!-- Soft shadows -->
+    <filter id="card-shadow" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#05191A" flood-opacity="0.34"/>
+    </filter>
+
+    <filter id="icon-shadow" x="-18%" y="-18%" width="136%" height="142%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#05191A" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <!-- Base canvas -->
+    <rect x="0" y="0" width="1200" height="400" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="1200" height="400" fill="url(#glow-mint)"/>
+    <rect x="0" y="0" width="1200" height="400" fill="url(#glow-orange)"/>
+
+    <!-- Restrained geometric background accents -->
+    <circle cx="96" cy="48" r="210" fill="none" stroke="#6EE7B7" stroke-opacity="0.06" stroke-width="1"/>
+    <circle cx="96" cy="48" r="300" fill="none" stroke="#6EE7B7" stroke-opacity="0.04" stroke-width="1"/>
+    <line x1="468" y1="48" x2="468" y2="352" stroke="#FAF8F4" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Minimal dot matrix (bottom-left decorative accent) -->
+    <g fill="#6EE7B7" fill-opacity="0.22">
+      <circle cx="58" cy="348" r="2"/>
+      <circle cx="72" cy="348" r="2"/>
+      <circle cx="86" cy="348" r="2"/>
+      <circle cx="100" cy="348" r="2"/>
+      <circle cx="58" cy="362" r="2"/>
+      <circle cx="72" cy="362" r="2"/>
+      <circle cx="86" cy="362" r="2"/>
+      <circle cx="100" cy="362" r="2"/>
+    </g>
+
+    <!-- ==================== LEFT: BRAND & APP ICON ==================== -->
+    <g id="brand-section">
+      <!-- Native App Icon (86x86 squircle) -->
+      <g filter="url(#icon-shadow)">
+        <rect x="56" y="76" width="86" height="86" rx="22" fill="url(#icon-bg)" stroke="#2F8580" stroke-opacity="0.65" stroke-width="1.2"/>
+        <!-- White calendar body -->
+        <rect x="72" y="96" width="54" height="50" rx="10" fill="#FAF8F4"/>
+        <!-- Subtle calendar top header tint -->
+        <path d="M 72 106 Q 72 96 82 96 L 116 96 Q 126 96 126 106 L 126 110 L 72 110 Z" fill="#D9F4ED"/>
+        <!-- Mint binding clasps -->
+        <rect x="84" y="89" width="7.5" height="14.5" rx="3.75" fill="#5EEAD4" stroke="#0E3B3C" stroke-width="1.5"/>
+        <rect x="106.5" y="89" width="7.5" height="14.5" rx="3.75" fill="#5EEAD4" stroke="#0E3B3C" stroke-width="1.5"/>
+        <!-- Deep teal & orange grid cells -->
+        <rect x="80" y="116" width="10.5" height="9.5" rx="2.5" fill="#134E4A"/>
+        <rect x="93.75" y="116" width="10.5" height="9.5" rx="2.5" fill="#134E4A"/>
+        <rect x="107.5" y="116" width="10.5" height="9.5" rx="2.5" fill="#F97316"/>
+        <rect x="80" y="129.5" width="10.5" height="9.5" rx="2.5" fill="#134E4A"/>
+        <rect x="93.75" y="129.5" width="10.5" height="9.5" rx="2.5" fill="#2A7A76"/>
+        <rect x="107.5" y="129.5" width="10.5" height="9.5" rx="2.5" fill="#134E4A"/>
+      </g>
+
+      <!-- Main Chinese Title -->
+      <text x="162" y="132" fill="#FAF8F4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="68" font-weight="700" letter-spacing="4">课间</text>
+
+      <!-- English Brand Name -->
+      <text x="166" y="162" fill="#6EE7B7" font-family="'SF Pro Display', 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" letter-spacing="4">KeJian</text>
+
+      <!-- Restrained Accent Bar -->
+      <rect x="56" y="196" width="56" height="3.5" rx="1.75" fill="url(#accent-line)"/>
+
+      <!-- Tagline -->
+      <text x="56" y="242" fill="#FAF8F4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="27" font-weight="600" letter-spacing="2">一周课程，一眼看清</text>
+
+      <!-- Subtle feature pills -->
+      <g font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500">
+        <rect x="56" y="272" width="114" height="30" rx="15" fill="#FAF8F4" fill-opacity="0.08" stroke="#6EE7B7" stroke-opacity="0.32" stroke-width="1"/>
+        <circle cx="72" cy="287" r="3" fill="#5EEAD4"/>
+        <text x="82" y="291.5" fill="#E2F5F0">Android 原生</text>
+
+        <rect x="182" y="272" width="106" height="30" rx="15" fill="#FAF8F4" fill-opacity="0.08" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="198" cy="287" r="3" fill="#FB923C"/>
+        <text x="208" y="291.5" fill="#FCE9D8">轻量周课表</text>
+      </g>
+    </g>
+
+    <!-- ==================== RIGHT: WEEKLY TIMETABLE MOCKUP ==================== -->
+    <g id="timetable-card" filter="url(#card-shadow)">
+      <!-- Card container -->
+      <rect x="496" y="24" width="672" height="352" rx="20" ry="20" fill="#FAF8F4"/>
+
+      <g clip-path="url(#card-clip)">
+        <!-- Card top bar -->
+        <rect x="496" y="24" width="672" height="40" fill="#F2EDE3"/>
+        <line x1="496" y1="64" x2="1168" y2="64" stroke="#E5DEC9" stroke-width="1"/>
+
+        <!-- Top bar left title -->
+        <circle cx="520" cy="44" r="4.5" fill="#134E4A"/>
+        <text x="533" y="49" fill="#134E4A" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">本周课表</text>
+        <text x="598" y="49" fill="#64748B" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500">·  秋季第 6 周</text>
+
+        <!-- Explicit illustrative badge -->
+        <rect x="1044" y="33" width="108" height="22" rx="11" fill="#E3F5F0" stroke="#A7DDD1" stroke-width="0.8"/>
+        <text x="1098" y="48" text-anchor="middle" fill="#134E4A" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600">课表排版示意</text>
+
+        <!-- Subtle weekend column tint (Sat & Sun) -->
+        <rect x="982" y="96" width="186" height="280" fill="#F4F0E7" fill-opacity="0.7"/>
+
+        <!-- Subtle "today" (Wed) column tint -->
+        <rect x="724" y="96" width="86" height="280" fill="#134E4A" fill-opacity="0.035"/>
+
+        <!-- Day-of-week header row -->
+        <line x1="496" y1="96" x2="1168" y2="96" stroke="#E8E2D5" stroke-width="1"/>
+        <line x1="552" y1="64" x2="552" y2="376" stroke="#E8E2D5" stroke-width="1"/>
+
+        <text x="524" y="84" text-anchor="middle" fill="#8A96A3" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600">时间</text>
+
+        <g font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+          <text x="595" y="84.5" fill="#334155">周一</text>
+          <text x="681" y="84.5" fill="#334155">周二</text>
+          <!-- Highlighted current day pill -->
+          <rect x="741" y="70" width="52" height="20" rx="10" fill="#134E4A"/>
+          <text x="767" y="84" fill="#FAF8F4">周三</text>
+          <text x="853" y="84.5" fill="#334155">周四</text>
+          <text x="939" y="84.5" fill="#334155">周五</text>
+          <text x="1025" y="84.5" fill="#7C8794">周六</text>
+          <text x="1111" y="84.5" fill="#7C8794">周日</text>
+        </g>
+
+        <!-- Vertical column dividers -->
+        <g stroke="#EDE8DC" stroke-width="1">
+          <line x1="638" y1="96" x2="638" y2="376"/>
+          <line x1="724" y1="96" x2="724" y2="376"/>
+          <line x1="810" y1="96" x2="810" y2="376"/>
+          <line x1="896" y1="96" x2="896" y2="376"/>
+          <line x1="982" y1="96" x2="982" y2="376"/>
+          <line x1="1068" y1="96" x2="1068" y2="376"/>
+        </g>
+
+        <!-- Horizontal time slot dividers -->
+        <g stroke="#EAE4D7" stroke-width="1" stroke-dasharray="3 3">
+          <line x1="552" y1="150" x2="1168" y2="150"/>
+          <line x1="552" y1="204" x2="1168" y2="204"/>
+          <line x1="552" y1="258" x2="1168" y2="258"/>
+          <line x1="552" y1="312" x2="1168" y2="312"/>
+        </g>
+
+        <!-- Time axis labels -->
+        <g text-anchor="middle" font-family="'SF Pro Display', 'Segoe UI', 'Microsoft YaHei', sans-serif">
+          <text x="524" y="120" fill="#475569" font-size="10.5" font-weight="600">08:30</text>
+          <text x="524" y="134" fill="#94A3B8" font-size="9">1-2节</text>
+
+          <text x="524" y="174" fill="#475569" font-size="10.5" font-weight="600">10:20</text>
+          <text x="524" y="188" fill="#94A3B8" font-size="9">3-4节</text>
+
+          <text x="524" y="228" fill="#475569" font-size="10.5" font-weight="600">14:00</text>
+          <text x="524" y="242" fill="#94A3B8" font-size="9">5-6节</text>
+
+          <text x="524" y="282" fill="#475569" font-size="10.5" font-weight="600">16:00</text>
+          <text x="524" y="296" fill="#94A3B8" font-size="9">7-8节</text>
+
+          <text x="524" y="336" fill="#475569" font-size="10.5" font-weight="600">19:00</text>
+          <text x="524" y="350" fill="#94A3B8" font-size="9">晚间</text>
+        </g>
+
+        <!-- ==================== COURSE BLOCKS (Fictional Examples) ==================== -->
+        <g font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+          <!-- Mon Slot 0: 素描基础 (Deep Teal) -->
+          <g>
+            <rect x="556" y="100" width="78" height="46" rx="9" fill="#E1F0EF" stroke="#B6D6D4" stroke-width="0.9"/>
+            <rect x="560" y="107" width="3.5" height="32" rx="1.75" fill="#134E4A"/>
+            <text x="569" y="120" fill="#0F3D3E" font-size="11.5" font-weight="700">素描基础</text>
+            <text x="569" y="136" fill="#3B6E6E" font-size="9.5">画室 201</text>
+          </g>
+
+          <!-- Mon Slot 2-3 (Double): 陶艺工坊 (Orange) -->
+          <g>
+            <rect x="556" y="208" width="78" height="100" rx="9" fill="#FFF0E3" stroke="#FACBA5" stroke-width="0.9"/>
+            <rect x="560" y="216" width="3.5" height="84" rx="1.75" fill="#F97316"/>
+            <text x="569" y="232" fill="#9A3412" font-size="11.5" font-weight="700">陶艺工坊</text>
+            <text x="569" y="250" fill="#C2591A" font-size="9.5">手作室 B1</text>
+            <text x="569" y="294" fill="#D97736" font-size="8.5" font-weight="600">14:00-17:30</text>
+          </g>
+
+          <!-- Tue Slot 1: 摄影构图 (Mint) -->
+          <g>
+            <rect x="642" y="154" width="78" height="46" rx="9" fill="#DFF7F0" stroke="#A3E4D2" stroke-width="0.9"/>
+            <rect x="646" y="161" width="3.5" height="32" rx="1.75" fill="#14B8A6"/>
+            <text x="655" y="174" fill="#0F4C4A" font-size="11.5" font-weight="700">摄影构图</text>
+            <text x="655" y="190" fill="#2A7B75" font-size="9.5">影棚 302</text>
+          </g>
+
+          <!-- Tue Slot 3: 版画实验 (Warm Sand) -->
+          <g>
+            <rect x="642" y="262" width="78" height="46" rx="9" fill="#FDF5DD" stroke="#EED693" stroke-width="0.9"/>
+            <rect x="646" y="269" width="3.5" height="32" rx="1.75" fill="#D97706"/>
+            <text x="655" y="282" fill="#78350F" font-size="11.5" font-weight="700">版画实验</text>
+            <text x="655" y="298" fill="#A16207" font-size="9.5">印艺坊</text>
+          </g>
+
+          <!-- Wed Slot 0: 创意写作 (Orange) -->
+          <g>
+            <rect x="728" y="100" width="78" height="46" rx="9" fill="#FFF0E3" stroke="#FACBA5" stroke-width="0.9"/>
+            <rect x="732" y="107" width="3.5" height="32" rx="1.75" fill="#F97316"/>
+            <text x="741" y="120" fill="#9A3412" font-size="11.5" font-weight="700">创意写作</text>
+            <text x="741" y="136" fill="#C2591A" font-size="9.5">阶梯 105</text>
+          </g>
+
+          <!-- Wed Slot 2: 色彩构成 (Mint) -->
+          <g>
+            <rect x="728" y="208" width="78" height="46" rx="9" fill="#DFF7F0" stroke="#A3E4D2" stroke-width="0.9"/>
+            <rect x="732" y="215" width="3.5" height="32" rx="1.75" fill="#14B8A6"/>
+            <text x="741" y="228" fill="#0F4C4A" font-size="11.5" font-weight="700">色彩构成</text>
+            <text x="741" y="244" fill="#2A7B75" font-size="9.5">画室 204</text>
+          </g>
+
+          <!-- Wed Slot 4: 电影赏析 (Deep Teal) -->
+          <g>
+            <rect x="728" y="316" width="78" height="46" rx="9" fill="#E1F0EF" stroke="#B6D6D4" stroke-width="0.9"/>
+            <rect x="732" y="323" width="3.5" height="32" rx="1.75" fill="#134E4A"/>
+            <text x="741" y="336" fill="#0F3D3E" font-size="11.5" font-weight="700">电影赏析</text>
+            <text x="741" y="352" fill="#3B6E6E" font-size="9.5">放映厅</text>
+          </g>
+
+          <!-- Thu Slot 1-2 (Double): 插画创作 (Deep Teal) -->
+          <g>
+            <rect x="814" y="154" width="78" height="100" rx="9" fill="#E1F0EF" stroke="#B6D6D4" stroke-width="0.9"/>
+            <rect x="818" y="162" width="3.5" height="84" rx="1.75" fill="#134E4A"/>
+            <text x="827" y="178" fill="#0F3D3E" font-size="11.5" font-weight="700">插画创作</text>
+            <text x="827" y="196" fill="#3B6E6E" font-size="9.5">设计坊 4F</text>
+            <text x="827" y="240" fill="#4C7D7D" font-size="8.5" font-weight="600">10:20-15:30</text>
+          </g>
+
+          <!-- Thu Slot 4: 民谣吉他 (Warm Sand) -->
+          <g>
+            <rect x="814" y="316" width="78" height="46" rx="9" fill="#FDF5DD" stroke="#EED693" stroke-width="0.9"/>
+            <rect x="818" y="323" width="3.5" height="32" rx="1.75" fill="#D97706"/>
+            <text x="827" y="336" fill="#78350F" font-size="11.5" font-weight="700">民谣吉他</text>
+            <text x="827" y="352" fill="#A16207" font-size="9.5">排练室</text>
+          </g>
+
+          <!-- Fri Slot 0: 视觉排版 (Mint) -->
+          <g>
+            <rect x="900" y="100" width="78" height="46" rx="9" fill="#DFF7F0" stroke="#A3E4D2" stroke-width="0.9"/>
+            <rect x="904" y="107" width="3.5" height="32" rx="1.75" fill="#14B8A6"/>
+            <text x="913" y="120" fill="#0F4C4A" font-size="11.5" font-weight="700">视觉排版</text>
+            <text x="913" y="136" fill="#2A7B75" font-size="9.5">机房 301</text>
+          </g>
+
+          <!-- Fri Slot 2: 建筑简史 (Warm Sand) -->
+          <g>
+            <rect x="900" y="208" width="78" height="46" rx="9" fill="#FDF5DD" stroke="#EED693" stroke-width="0.9"/>
+            <rect x="904" y="215" width="3.5" height="32" rx="1.75" fill="#D97706"/>
+            <text x="913" y="228" fill="#78350F" font-size="11.5" font-weight="700">建筑简史</text>
+            <text x="913" y="244" fill="#A16207" font-size="9.5">报告厅</text>
+          </g>
+
+          <!-- Sat Slot 1: 户外写生 (Orange) -->
+          <g>
+            <rect x="986" y="154" width="78" height="46" rx="9" fill="#FFF0E3" stroke="#FACBA5" stroke-width="0.9"/>
+            <rect x="990" y="161" width="3.5" height="32" rx="1.75" fill="#F97316"/>
+            <text x="999" y="174" fill="#9A3412" font-size="11.5" font-weight="700">户外写生</text>
+            <text x="999" y="190" fill="#C2591A" font-size="9.5">植物园</text>
+          </g>
+
+          <!-- Sun Slot 2: 手冲咖啡 (Mint) -->
+          <g>
+            <rect x="1072" y="208" width="78" height="46" rx="9" fill="#DFF7F0" stroke="#A3E4D2" stroke-width="0.9"/>
+            <rect x="1076" y="215" width="3.5" height="32" rx="1.75" fill="#14B8A6"/>
+            <text x="1085" y="228" fill="#0F4C4A" font-size="11.5" font-weight="700">手冲咖啡</text>
+            <text x="1085" y="244" fill="#2A7B75" font-size="9.5">生活馆</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- Crisp card border -->
+      <rect x="496" y="24" width="672" height="352" rx="20" ry="20" fill="none" stroke="#E6DFD1" stroke-width="1"/>
+    </g>
+
+    <!-- Subtle inner border around full banner for clean GitHub light/dark edge -->
+    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="27.25" ry="27.25" fill="none" stroke="#5EEAD4" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+</svg>
