@@ -8,7 +8,7 @@
 
 ## 下载最新稳定版
 
-当前稳定版本为 v1.6.0，支持 Android 8.0 及以上系统，公开版不含个人课表。
+当前稳定版本为 v1.6.1，支持 Android 8.0 及以上系统，公开版不含个人课表。
 
 - [直接下载 KeJian-Android.apk](https://github.com/chongbiaoying/kejian-updates/releases/latest/download/KeJian-Android.apk)
 - [查看最新 Release 说明与校验文件](https://github.com/chongbiaoying/kejian-updates/releases/latest)
@@ -42,4 +42,4 @@
 
 本仓库仅发布签名 APK 与配套文档，不包含应用源代码。
 
-仓库默认分支保持为 `main`，根目录仅保留最新 `KeJian-10.apk` 与 `version.json` 以配合手机应用内更新。常规下载请使用 [最新 Release](https://github.com/chongbiaoying/kejian-updates/releases/latest) 中的 `KeJian-Android.apk`，历史版本可在 [Releases](https://github.com/chongbiaoying/kejian-updates/releases) 中查阅。
+仓库默认分支保持为 `main`，根目录仅保留最新 `KeJian-11.apk` 与 `version.json` 以配合手机应用内更新。常规下载请使用 [最新 Release](https://github.com/chongbiaoying/kejian-updates/releases/latest) 中的 `KeJian-Android.apk`，历史版本可在 [Releases](https://github.com/chongbiaoying/kejian-updates/releases) 中查阅。

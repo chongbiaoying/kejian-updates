@@ -4,6 +4,10 @@
 
 以下记录各公开版本的主要变化，日期均为 GitHub Release 发布日期。
 
+## [v1.6.1](https://github.com/chongbiaoying/kejian-updates/releases/tag/v1.6.1) - 2026-12-31
+
+- 「课间」更名为「七拍」，换用深蓝底暖色波形与金色圆点新图标，直接覆盖安装即可沿用原有课表数据与桌面小组件，切勿卸载。
+
 ## [v1.6.0](https://github.com/chongbiaoying/kejian-updates/releases/tag/v1.6.0) - 2026-12-31
 
 ### 作息与时间编辑
