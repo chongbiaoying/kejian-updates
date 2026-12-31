@@ -1,8 +1,8 @@
-![课间 KeJian 应用横幅与一周示意课表](assets/cover.svg)
+![七拍 应用横幅与一周示意课表](assets/cover.svg)
 
-# 课间 KeJian
+# 七拍
 
-原生、无广告的 Android 课程表应用，课表数据保存在本地。
+原生、无广告的 Android 课程表应用（原名「课间」），课表数据保存在本地。
 
 作者 [@chongbiaoying](https://github.com/chongbiaoying)
 
@@ -13,7 +13,7 @@
 - [直接下载 KeJian-Android.apk](https://github.com/chongbiaoying/kejian-updates/releases/latest/download/KeJian-Android.apk)
 - [查看最新 Release 说明与校验文件](https://github.com/chongbiaoying/kejian-updates/releases/latest)
 
-旧版本升级请直接覆盖安装，切勿先卸载，以免清除本地课表。
+原「课间」老用户及旧版本升级请直接覆盖安装，原有仓库与下载链接保持兼容，切勿先卸载，以免清除本地课表。
 
 ## 核心特色
 
